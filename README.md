@@ -1,4 +1,4 @@
-# k-means_Clustering_of_Remotely_Sensed_Geophysical_Data
+# k-means Clustering of Remotely Sensed Geophysical Data
 ## Overview
 This repository contains Python scripts for applying k-means clustering to magnetic, gravity and radiometric datasets to identify domains with similar geophysical characteristics and support geological interpretation.
 
