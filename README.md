@@ -5,6 +5,7 @@ This repository contains Python scripts for applying k-means clustering to magne
 The workflow covers data preparation, selection of the number of clusters (k), k-means clustering, cluster characterisation and principal component analysis (PCA). It provides a reproducible, quantitative approach to investigating geological boundaries, spatial relationships and subsurface structures across different study areas.
 
 Developed by Joshua Irving and Angela Rodrigues 
+
 ## Contents 
 The repository contains five Jupyter Notebooks organised into the following processing stages:
 
