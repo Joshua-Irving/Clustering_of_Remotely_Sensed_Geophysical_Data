@@ -1,0 +1,32 @@
+DatasetHeader Begin
+	Version		= "7.0"
+	Name		= "RTP_1VD.ers"
+	LastUpdated	= Fri Jun 21 10:47:28 GMT 2024
+	DataSetType	= ERStorage
+	DataType	= Raster
+	ByteOrder	= LSBFirst
+	CoordinateSpace Begin
+		Datum		= "GDA94"
+		Projection	= "MGA55"
+		CoordinateType	= EN
+		Units		= "METERS"
+		Rotation	= 0:0:0.0
+	CoordinateSpace End
+	RasterInfo Begin
+		CellType	= IEEE4ByteReal
+		NullCellValue	= -999999
+		CellInfo Begin
+			Xdimension	= 100
+			Ydimension	= 100
+		CellInfo End
+		NrOfLines	= 631
+		NrOfCellsPerLine	= 401
+		RegistrationCoord Begin
+			Eastings	= 559750
+			Northings	= 5813950
+		RegistrationCoord End
+		RegistrationCellX	= 0
+		RegistrationCellY	= 630
+		NrOfBands	= 1
+	RasterInfo End
+DatasetHeader End
