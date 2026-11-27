@@ -24,43 +24,41 @@ The repository contains five Jupyter Notebooks organised into the following proc
 
 - 5_Principal_Component_Analysis
     - Applies PCA to unweighted standardised geophysical features to investigate feature contributions, cluster separation and relationships          within the multivariate dataset.
-## Required Python Libraries 
-The workflow requires Python 3, JupyterLab and the following libraries:
-- GDAL (osgeo)
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Yellowbrick
-- SciPy
-- GeoPandas
-- Rasterio
-- ipympl
-The Python standard libraries os, pathlib and collections are also used but do not require separate installation.
+
+## Installation and quickstart
+
+Clone or download the repository from GitHub. You can do this in Anaconda prompt:
+
+```git clone https://github.com/Joshua-Irving/Clustering_of_Remotely_Sensed_Geophysical_Data.git```
+
+Before running the Jupyter notebooks, please install a new conda environment with the following packages:
+
+```conda create -n geophys_cluster -c conda-forge python=3.12 gdal numpy pandas matplotlib seaborn scikit-learn yellowbrick scipy geopandas rasterio ipympl jupyter jupyterlab```
+
+then activate the new environment:
+
+```conda activate geophys_cluster```
+
+navigate to the main folder, eg., 
+
+```cd documents/github/Clustering_of_Remotely_Sensed_Geophysical_Data```
+
+and start jupyter notebook:
+
+```jupyter notebook```
+
 ## How to Use
-1. Download the repository
-   - Clone or download the repository from GitHub and open the Jupyter Notebooks in JupyterLab.
-2. Prepare the geophysical datasets
-   - Prepare the magnetic, gravity and radiometric raster datasets, including any filtering and derivative calculations required for the study
-     area.
-   - Place the input rasters in 1_Resampling_Data/Input/.
-3. Configure the notebooks
-   - Each notebook contains a User Configuration section where relevant parameters can be adjusted, including:
-   - Input raster filenames and spatial resolution.
-   - Geophysical features and their relative weights.
-   - Number of clusters (k).
-   - Input features and processing parameters may vary depending on the study area and research objectives. The supplied workflow expects the        nine geophysical features specified in the notebooks.
-4. Run the notebooks
+
+### 1) Run the notebooks
    - Run the notebooks in numerical order, beginning with data resampling and progressing through clustering and subsequent analysis.
    - The number of clusters and feature weights used for the final clustering should be consistent with those evaluated during cluster
      selection.
    - The cluster analysis and PCA notebooks can be run independently once the clustered datasets have been generated.
-5. Access the results
+### 2) Access the results
    - Processed datasets, figures and statistical tables are automatically saved in the corresponding notebook's Output folder.
 ## Additional Notes
- - The scripts use relative file paths. Each notebook should be run with its corresponding folder as the working directory.
- - Input rasters should have valid spatial referencing and compatible geophysical features.
+ - The scripts use relative file paths. 
+ - If using with your own data, Input rasters should have valid spatial referencing and compatible geophysical features.
  - The geological overlap analysis requires an additional geological polygon shapefile, specified in 4_Cluster_Analysis/Input/, with an
    attribute identifying the geological groups.
 -  The workflow uses geophysical similarity to identify clusters. Geological interpretations should be evaluated alongside existing mapping,
