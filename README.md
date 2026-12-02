@@ -63,5 +63,10 @@ and start jupyter notebook:
    attribute identifying the geological groups.
 -  The workflow uses geophysical similarity to identify clusters. Geological interpretations should be evaluated alongside existing mapping,
    geophysical observations and geological expertise.
+## Citation
+If you use this code, please cite the following:
+
+    Irving, J., Rodrigues, A. and Betts, P. (2026) ‘k-means Clustering of Remotely Sensed Geophysical Data’. Zenodo. Available at: https://doi.org/10.5281/zenodo.24736966
+
 ## Problems
 Please report any bugs or feature requests by creating an issue in this GitHub repository.
